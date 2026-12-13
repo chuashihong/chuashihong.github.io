@@ -10,12 +10,11 @@ export const experience = [
     org: "Lucence",
     time: "May 2025 – Present",
     points: [
-      "Developing a new procurement system for Finance (accounts payable and receivable), integrated with company-wide inventory.",
-      "Developing a new laboratory system that tracks sample status and processing stages.",
-      "Built the React frontend of an OCR order-intake app and rolled it out within about two months of joining, ahead of schedule, reducing manual data entry and errors.",
-      "Delivered frontend upgrades and fixes for internal sample-tracking platforms, supporting user acceptance testing and documentation.",
+      "Built the ordering flow of a new laboratory system, cutting order creation time by 60%. The system also makes sample and delivery status clearer to track, and its improved notifications brought staff communication turnaround from a few hours to within one hour.",
+      "Built the React frontend of an OCR order-intake app and rolled it out ahead of schedule, about two months after joining, reducing manual data entry and errors; now handle its maintenance and upgrades.",
+      "Developing a new procurement system covering accounts payable, accounts receivable and company-wide inventory, aimed at reducing repetitive work and improving standard procedures and audit trails.",
+      "Delivered frontend upgrades and fixes to an internal sample-tracking platform used by business teams, including user acceptance testing support and documentation.",
       "Automated team-lead reporting with Google Apps Script, including Notion card creation and a weekly newsletter.",
-      "Work with AWS (Lambda, API Gateway, S3, Cognito, IAM, CloudWatch) and the Serverless Framework.",
     ],
   },
   {
