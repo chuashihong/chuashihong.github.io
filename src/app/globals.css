@@ -2,42 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
-}
-
+:root { --bg: 250 250 249; --fg: 28 25 23; --muted: 87 83 78; --line: 228 226 223; --accent: 15 107 92; }
 @media (prefers-color-scheme: dark) {
-  :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 20, 20, 20;
-    --background-end-rgb: 40, 40, 40;
-  }
+  :root { --bg: 18 20 22; --fg: 236 236 234; --muted: 165 168 170; --line: 46 50 54; --accent: 94 205 180; }
 }
-html {
-  scroll-behavior: smooth;
-}
-body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
-}
+html { scroll-behavior: smooth; }
+body { background: rgb(var(--bg)); color: rgb(var(--fg)); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; }
 
-.navLink {
-  @apply text-lg font-semibold mr-4 hover:underline hover:text-blue-600 transition duration-300;
-}
-
-a {
-  @apply cursor-pointer;
-}
-
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+@layer components {
+  .field { @apply w-full rounded-md border border-line bg-transparent px-3 py-2; }
 }
