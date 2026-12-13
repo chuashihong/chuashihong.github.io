@@ -10,10 +10,12 @@ export const experience = [
     org: "Lucence",
     time: "May 2025 – Present",
     points: [
-      "Built the React frontend of an OCR application that turns order forms into laboratory system records, cutting manual data entry and errors.",
-      "Automated a team-lead reporting workflow with Google Apps Script, Notion and a weekly newsletter.",
-      "Develop and support internal sample-tracking tools used by business teams.",
-      "Work on new laboratory tracking and procurement systems.",
+      "Developing a new procurement system for Finance (accounts payable and receivable), integrated with company-wide inventory.",
+      "Developing a new laboratory system that tracks sample status and processing stages.",
+      "Built the React frontend of an OCR order-intake app and rolled it out within about two months of joining, ahead of schedule, reducing manual data entry and errors.",
+      "Delivered frontend upgrades and fixes for internal sample-tracking platforms, supporting user acceptance testing and documentation.",
+      "Automated team-lead reporting with Google Apps Script, including Notion card creation and a weekly newsletter.",
+      "Work with AWS (Lambda, API Gateway, S3, Cognito, IAM, CloudWatch) and the Serverless Framework.",
     ],
   },
   {
